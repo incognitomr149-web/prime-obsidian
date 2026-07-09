@@ -7,7 +7,7 @@
 // can degrade to a placeholder flow.
 // ============================================================
 
-import { env, isBkashConfigured } from "@/lib/env";
+export { env, isBkashConfigured } from "@/lib/env";
 import { PaymentNotConfiguredError } from "./stripe";
 
 // ── Types ───────────────────────────────────────────────────
