@@ -1,0 +1,36 @@
+# OBSIDIAN — robots.txt
+# Allow all crawlers to index public storefront content.
+# Admin, account and API routes are disallowed.
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api
+
+User-agent: facebookexternalhit
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /api
+
+# Sitemap
+Sitemap: http://localhost:3000/sitemap.xml

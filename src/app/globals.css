@@ -1,0 +1,266 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.875rem;
+  /* OBSIDIAN luxury light theme */
+  --background: oklch(0.985 0.002 280);
+  --foreground: oklch(0.18 0.01 280);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.01 280);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.01 280);
+  --primary: oklch(0.21 0.02 280);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.965 0.005 280);
+  --secondary-foreground: oklch(0.21 0.02 280);
+  --muted: oklch(0.965 0.005 280);
+  --muted-foreground: oklch(0.52 0.015 280);
+  --accent: oklch(0.95 0.02 300);
+  --accent-foreground: oklch(0.21 0.02 280);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.915 0.006 280);
+  --input: oklch(0.915 0.006 280);
+  --ring: oklch(0.4 0.18 295);
+  --chart-1: oklch(0.55 0.24 295);
+  --chart-2: oklch(0.6 0.2 245);
+  --chart-3: oklch(0.65 0.22 340);
+  --chart-4: oklch(0.7 0.18 200);
+  --chart-5: oklch(0.72 0.16 60);
+  --sidebar: oklch(0.985 0.002 280);
+  --sidebar-foreground: oklch(0.18 0.01 280);
+  --sidebar-primary: oklch(0.21 0.02 280);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.965 0.005 280);
+  --sidebar-accent-foreground: oklch(0.21 0.02 280);
+  --sidebar-border: oklch(0.915 0.006 280);
+  --sidebar-ring: oklch(0.4 0.18 295);
+
+  /* OBSIDIAN brand palette (matches screenshot: deep purple/blue/pink) */
+  --obs-deep: #0b0717;
+  --obs-night: #140d2e;
+  --obs-plum: #1f1640;
+  --obs-blue: #4776e6;
+  --obs-purple: #8e54e9;
+  --obs-pink: #ff5370;
+  --obs-gold: #e8c87a;
+}
+
+.dark {
+  --background: oklch(0.145 0.02 280);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0.025 280);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0.025 280);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0.02 280);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0.02 280);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.32 0.12 295);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 12%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.6 0.2 295);
+  --chart-1: oklch(0.55 0.24 295);
+  --chart-2: oklch(0.6 0.2 245);
+  --chart-3: oklch(0.65 0.22 340);
+  --chart-4: oklch(0.7 0.18 200);
+  --chart-5: oklch(0.72 0.16 60);
+  --sidebar: oklch(0.205 0.025 280);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.55 0.24 295);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0.02 280);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 12%);
+  --sidebar-ring: oklch(0.6 0.2 295);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "cv01", "cv11";
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--obs-purple) 35%, transparent);
+    color: white;
+  }
+}
+
+/* ── OBSIDIAN luxury utilities ─────────────────────────────── */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+
+  .tracking-luxe { letter-spacing: 0.22em; }
+  .tracking-wide-luxe { letter-spacing: 0.14em; }
+
+  /* Frosted glassmorphism card (matches screenshot feature cards) */
+  .glass-frost {
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.06) 100%
+    );
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow:
+      0 8px 40px -12px rgba(0, 0, 0, 0.45),
+      inset 0 1px 0 0 rgba(255, 255, 255, 0.16);
+  }
+  .glass-frost-light {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 10px 40px -16px rgba(20, 13, 46, 0.25);
+  }
+  .glass-dark-card {
+    background: linear-gradient(
+      135deg,
+      rgba(22, 16, 48, 0.82) 0%,
+      rgba(11, 7, 23, 0.88) 100%
+    );
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 18px 60px -20px rgba(0, 0, 0, 0.7);
+  }
+
+  /* The swirling mesh-gradient hero background */
+  .obs-hero-gradient {
+    background-color: var(--obs-deep);
+    background-image:
+      radial-gradient(at 18% 22%, rgba(71, 118, 230, 0.55) 0px, transparent 45%),
+      radial-gradient(at 82% 18%, rgba(142, 84, 233, 0.50) 0px, transparent 48%),
+      radial-gradient(at 74% 78%, rgba(255, 83, 112, 0.40) 0px, transparent 45%),
+      radial-gradient(at 28% 86%, rgba(71, 118, 230, 0.35) 0px, transparent 50%),
+      linear-gradient(135deg, #0b0717 0%, #140d2e 45%, #1f1640 100%);
+  }
+
+  .gradient-text-aurora {
+    background: linear-gradient(110deg, #fff 0%, #c9d4ff 30%, #d8b6ff 55%, #ffb3c0 80%, #fff 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+  .gradient-text-brand {
+    background: linear-gradient(110deg, var(--obs-blue), var(--obs-purple) 55%, var(--obs-pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+  }
+
+  .ring-hairline { box-shadow: inset 0 0 0 1px rgba(255,255,255,0.10); }
+
+  .shadow-luxe { box-shadow: 0 24px 70px -28px rgba(20, 13, 46, 0.55); }
+  .shadow-luxe-lg { box-shadow: 0 40px 100px -30px rgba(20, 13, 46, 0.6); }
+
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  }
+
+  .scrollbar-luxe::-webkit-scrollbar { width: 8px; height: 8px; }
+  .scrollbar-luxe::-webkit-scrollbar-track { background: transparent; }
+  .scrollbar-luxe::-webkit-scrollbar-thumb {
+    background: rgba(142, 84, 233, 0.4);
+    border-radius: 999px;
+  }
+  .scrollbar-luxe::-webkit-scrollbar-thumb:hover { background: rgba(142, 84, 233, 0.65); }
+
+  .animate-float-slow { animation: floatSlow 14s ease-in-out infinite; }
+  .animate-float-slower { animation: floatSlow 20s ease-in-out infinite; }
+  .animate-drift { animation: drift 26s ease-in-out infinite; }
+  .animate-shimmer { animation: shimmer 3.2s linear infinite; }
+  .animate-pulse-glow { animation: pulseGlow 4s ease-in-out infinite; }
+  .animate-marquee { animation: marquee 38s linear infinite; }
+  .animate-rise { animation: rise 0.9s cubic-bezier(0.16,1,0.3,1) both; }
+  .animate-fade-up { animation: fadeUp 0.8s cubic-bezier(0.16,1,0.3,1) both; }
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(4%, -3%) scale(1.06); }
+  66% { transform: translate(-3%, 4%) scale(0.97); }
+}
+@keyframes drift {
+  0%, 100% { transform: translate(0,0) rotate(0deg); }
+  50% { transform: translate(-5%, 6%) rotate(8deg); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hide number input spinners */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; }
