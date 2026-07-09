@@ -8,7 +8,7 @@
 // ============================================================
 
 export { env, isBkashConfigured } from "@/lib/env";
-import { PaymentNotConfiguredError } from "./stripe";
+export { PaymentNotConfiguredError } from "./stripe";
 
 // ── Types ───────────────────────────────────────────────────
 export interface BkashToken {
